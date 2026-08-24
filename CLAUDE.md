@@ -16,7 +16,7 @@ from `.claude/agents/` or `.claude/skills/` in this repo.
 
 ```sh
 npm install   # no dependencies yet, but keeps the lifecycle real
-npm test      # node --test src/
+npm test      # node --test
 ```
 
 ## Conventions
