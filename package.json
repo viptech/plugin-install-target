@@ -1,0 +1,10 @@
+{
+  "name": "plugin-install-target",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal standalone project used to rehearse installing/updating/rolling back the sdd-engineering plugin from dev-digest-ai-marketplace. No local copies of any SDD agent/skill live here on purpose.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test src/"
+  }
+}
